@@ -1,0 +1,5 @@
+
+    <style name="Base.Theme.25Zaiceva23102" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
